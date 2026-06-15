@@ -1,0 +1,42 @@
+Here are the complete steps to start everything, in order
+
+---
+Step 1 — Sign in to Modal (once only)
+
+! modal token new
+Browser opens → log in → token saved automatically.
+
+---
+Step 2 — Deploy Karnak-8B to Modal (once, takes ~5-10 min)
+
+Open a terminal, go to the backend folder
+cd CUsersbedyaOneDriveDesktopGradution App_Final_VPatients_Dashboardbackend
+modal deploy chatbot_gguf.py
+Modal will print a URL like
+httpsabdulrhman-ksa177--karnak-8b-vllm-karnak-8b-web.modal.run
+Copy that URL and paste it into backend.env
+KARNAK_MODAL_URL=httpsabdulrhman-ksa177--karnak-8b-vllm-karnak-8b-web.modal.run
+
+---
+Step 3 — Start the FastAPI backend (port 8001)
+
+Open Terminal 1
+cd CUsersbedyaOneDriveDesktopGradution App_Final_VPatients_Dashboardbackend
+pip install -r requirements.txt
+uvicorn mainapp --host 127.0.0.1 --port 8001 --reload
+
+---
+Step 4 — Start the Chatbot bridge (port 8005)
+
+Open Terminal 2
+cd CUsersbedyaOneDriveDesktopGradution App_Final_VPatients_Dashboardbackend
+pip install python-dotenv httpx fastapi uvicorn
+uvicorn chatbotapp --host 127.0.0.1 --port 8005 --reload
+
+---
+Step 5 — Start the Frontend (port 5173)
+
+Open Terminal 3
+cd CUsersbedyaOneDriveDesktopGradution App_Final_VPatients_Dashboardfrontend
+npm install
+npm run dev

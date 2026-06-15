@@ -1,0 +1,16 @@
+You may now use these secrets in your application.
+
+Websocket URL
+wss://voice-agent-y0a26coc.livekit.cloud
+
+API key
+API6SsezfJ56KDe
+
+API secret
+jz9ULNfxEQtWXSJmmKltZBkNCw3UqcQpNd7YbulcPBS
+
+Environment variables
+LIVEKIT_URL=wss://voice-agent-y0a26coc.livekit.cloud
+LIVEKIT_API_KEY=API6SsezfJ56KDe
+LIVEKIT_API_SECRET=jz9ULNfxEQtWXSJmmKltZBkNCw3UqcQpNd7YbulcPBS
+
